@@ -1,0 +1,6 @@
+{
+  "bot_name": "hama",
+  "help_reply": "اهلا وسهلا {user_name}\r\n\r\nاستخدم @help لمعرفة الأوامر المتاحة.",
+  "admin_reply": "للتواصل مع الإدارة:\r\ntelegram: @hama_DEV\r\n\r\ndev by hama",
+  "emoji_reply": "[00FFFF][B][C]──────────────\r\n[b][c][99FF80] @help [4CC417]@@⚡\r\n[00FFFF]──────────────\r\n[FFD700][B][C] by hama [F88017]⚡\r\n[00FFFF]──────────────"
+}

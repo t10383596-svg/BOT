@@ -1,0 +1,34 @@
+{
+  "bot_name": "zenith",
+  "guest_uid": "4399455771",
+  "guest_password": "04C5D9973104233EC3807B88DD2B9CC504A645BAE4AA1A26FACFB6990EE2B67A",
+  "replies": {
+    "help_welcome": "[C][B][33FFF3]\\n\\n\\nاهلا وسهلا  {user_name}\\n\\n\\n",
+    "help_menu_1": "[C][B]\r\n[FFFF00]❖━━━╮\r\n        [E4287C][B][C]لجعل السكود إلي :\r\n              [E42217][B][C]@3\r\n              [717D7D][B][C]@5\r\n              [F52887][B][C]@6bbb\r\n╰━━─[FFFF00]─╯",
+    "help_menu_2": "[C][B]\r\n              [FFFF00]❖━━━╮\r\n        [FFD700][B][C]فتح فريق 5 للاعب:\r\n              [00BFFF]@inv <id>\r\n╰━━─[FFFF00]─╯\r\n              [FFFF00]❖━━━╮\r\n        [F62817][B][C]سبام طلبات انضمام للفريق:hama......\r\n              [FFFFFF]@sp <id>\r\n╰━━─[FFFF00]─╯",
+    "help_menu_3": "[C][B]\r\n  \r\n              [FFFF00]❖━━━╮\r\n        [2B65EC][B][C]سبام طلبات انضمام للروم:\r\n              [FFFFFF]@room <id>\r\n╰━━─[FFFF00]─╯\r\n              [FFFF00]❖━━━╮\r\n        [FFD700][B][C]فحص حالة باند للاعب:\r\n              [306EFF][B][C]@check <id>\r\n╰━━─[FFFF00]─╯jfjf",
+    "help_menu_4": "[C][B][FFFF00]❖━━━╮\r\n        [C12869][B][C]عرض معلومات الاعب\r\n              [FFFFFF][B][C]@info\r\n╰━━─[FFFF00]─╯",
+    "help_menu_5": "[C][B][FFFF00]❖━━━╮\r\n        [157DEC][B][C]من بسكواد اللاعب:\r\n              [FFFFFF][B][C]@status <id>\r\n╰━━─[FFFF00]─╯\r\n              [FFFF00]❖━━━╮\r\n        [4C7D7E][B][C]دعوة لاعب معك للفريق:hama..\r\n              [FFFFFF]@send <id>\r\n╰━━─[FFFF00]─╯",
+    "admin_reply": "[C][B][F62817]\r\nإذا كنت من محبي لعبة فري فاير وتبحث عن تفوق ؟\r\nنقدم لك عروض ومزايا تجعلك انت الملك !\r\nلشراء بوت او اي شي ول استفسار تواصل معي\r\n\r\n[FFFFFF] telegram:[00FF00]@hama_DEV\r\n \r\n[b][i][A5E2CF] dev by zenith  ",
+    "help_menu_6": "[C][B][FFFF00]❖━━━╮\r\n        [4AA02C][B][C]لاغ عبر تيم كود:\r\n              [00BFFF]@lag <team cod>\r\n╰━━─[FFFF00]─╯\r\n[FFFF00]❖━━━╮\r\n        [FFFC17][B][C]لاغ متوسط عبر تيم كود:\r\n              [00BFFF]@lag <team cod> 2\r\n╰━━─[FFFF00]─╯",
+    "help_menu_7": "[C][B][FFFF00]❖━━━╮\r\n        [C35617][B][C]لاغ قوي عبر تيم كود:\r\n              [00BFFF]@lag <team cod> 3\r\n╰━━─[FFFF00]─╯\r\n              [FFFF00]❖━━━╮\r\n        [F62217][B][C]طرد البوت :\r\n              [FFFFFF]@solo\r\n╰━━─[FFFF00]─╯",
+    "help_menu_8": "[C][B][FFFF00]❖━━━╮\r\n        [357EC7][B][C]أراحت البوت 10 ثواني \r\n              [FFFFFF]@rest\r\n╰━━─[FFFF00]─╯\r\n              [FFFF00]❖━━━╮\r\n        [4CC417][B][C]لمعرفة المطور وتواصل\r\n              [b][c][6C2DC7]@admin\r\n╰━━─[FFFF00]─╯"
+  },
+  "commands": {
+    "help": "@help",
+    "admin": "@admin",
+    "sp": "@sp",
+    "status": "@status",
+    "inv": "@inv",
+    "spam": "@spam",
+    "info": "@info",
+    "check": "@check",
+    "lag": "@lag",
+    "solo": "@solo",
+    "rest": "@rest",
+    "start": "@start",
+    "spm": "@spm",
+    "send": "@send",
+    "room": "@room"
+  }
+}

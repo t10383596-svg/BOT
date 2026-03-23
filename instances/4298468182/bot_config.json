@@ -1,0 +1,34 @@
+{
+  "bot_name": "hama",
+  "guest_uid": "",
+  "guest_password": "",
+  "replies": {
+    "help_welcome": "[C][B][33FFF3]\\n\\n\\nاهلا وسهلا  {user_name}\\n\\n\\n",
+    "help_menu_1": "[C][B]\n[FFFF00]❖━━━╮\n        [E4287C][B][C]لجعل السكود إلي :\n              [E42217][B][C]@3\n              [717D7D][B][C]@5\n              [F52887][B][C]@6\n╰━━─[FFFF00]─╯",
+    "help_menu_2": "[C][B]\n              [FFFF00]❖━━━╮\n        [FFD700][B][C]فتح فريق 5 للاعب:\n              [00BFFF]@inv <id>\n╰━━─[FFFF00]─╯\n              [FFFF00]❖━━━╮\n        [F62817][B][C]سبام طلبات انضمام للفريق:\n              [FFFFFF]@sp <id>\n╰━━─[FFFF00]─╯",
+    "help_menu_3": "[C][B]\n  \n              [FFFF00]❖━━━╮\n        [2B65EC][B][C]سبام طلبات انضمام للروم:\n              [FFFFFF]@room <id>\n╰━━─[FFFF00]─╯\n              [FFFF00]❖━━━╮\n        [FFD700][B][C]فحص حالة باند للاعب:\n              [306EFF][B][C]@check <id>\n╰━━─[FFFF00]─╯",
+    "help_menu_4": "[C][B][FFFF00]❖━━━╮\n        [C12869][B][C]عرض معلومات الاعب\n              [FFFFFF][B][C]@info\n╰━━─[FFFF00]─╯",
+    "help_menu_5": "[C][B][FFFF00]❖━━━╮\n        [157DEC][B][C]من بسكواد اللاعب:\n              [FFFFFF][B][C]@status <id>\n╰━━─[FFFF00]─╯\n              [FFFF00]❖━━━╮\n        [4C7D7E][B][C]دعوة لاعب معك للفريق:\n              [FFFFFF]@send <id>\n╰━━─[FFFF00]─╯",
+    "help_menu_6": "[C][B][FFFF00]❖━━━╮\n        [4AA02C][B][C]لاغ عبر تيم كود:\n              [00BFFF]@lag <team cod>\n╰━━─[FFFF00]─╯\n[FFFF00]❖━━━╮\n        [FFFC17][B][C]لاغ متوسط عبر تيم كود:\n              [00BFFF]@lag <team cod> 2\n╰━━─[FFFF00]─╯",
+    "help_menu_7": "[C][B][FFFF00]❖━━━╮\n        [C35617][B][C]لاغ قوي عبر تيم كود:\n              [00BFFF]@lag <team cod> 3\n╰━━─[FFFF00]─╯\n              [FFFF00]❖━━━╮\n        [F62217][B][C]طرد البوت :\n              [FFFFFF]@solo\n╰━━─[FFFF00]─╯",
+    "help_menu_8": "[C][B][FFFF00]❖━━━╮\n        [357EC7][B][C]أراحت البوت 10 ثواني \n              [FFFFFF]@rest\n╰━━─[FFFF00]─╯\n              [FFFF00]❖━━━╮\n        [4CC417][B][C]لمعرفة المطور وتواصل\n              [b][c][6C2DC7]@admin\n╰━━─[FFFF00]─╯",
+    "admin_reply": "[C][B][F62817]\nإذا كنت من محبي لعبة فري فاير وتبحث عن تفوق ؟\nنقدم لك عروض ومزايا تجعلك انت الملك !\nلشراء بوت او اي شي ول استفسار تواصل معي\n\n[FFFFFF] telegram:[00FF00]@hama_DEV\n \n[b][i][A5E2CF] dev by hama  "
+  },
+  "commands": {
+    "help": "@help",
+    "admin": "@admin",
+    "sp": "@sp",
+    "status": "@status",
+    "inv": "@inv",
+    "spam": "@spam",
+    "info": "@info",
+    "check": "@check",
+    "lag": "@lag",
+    "solo": "@solo",
+    "rest": "@rest",
+    "start": "@start",
+    "spm": "@spm",
+    "send": "@send",
+    "room": "@room"
+  }
+}

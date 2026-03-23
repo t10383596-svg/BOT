@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>host zenith</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@600&family=Rajdhani:wght@500;700&display=swap');
+
+        body, html {
+            margin: 0; padding: 0; height: 100%;
+            font-family: 'Rajdhani', sans-serif;
+            background: #000; color: #fff; overflow: hidden;
+        }
+
+        #intro {
+            position: fixed; top:0; left:0; width:100%; height:100%;
+            background:#000; display:flex; justify-content:center; align-items:center;
+            z-index:9999; animation: fadeOut 2.5s forwards 1.8s;
+        }
+        .splash-text {
+            font-family: 'Orbitron', sans-serif; font-size: 2.2rem;
+            color: #00d4ff; text-shadow: 0 0 15px #00d4ff;
+            animation: pulse 1s infinite;
+        }
+        @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.5; } }
+        @keyframes fadeOut { to { opacity: 0; visibility: hidden; } }
+
+        .wrapper {
+            height: 100vh; display: flex; justify-content: center; align-items: center;
+            background-image: url('https://w0.peakpx.com/wallpaper/424/62/HD-wallpaper-garena-free-fire-logo-neon-lights-creative-black-background-garena-free-fire-free-fire.jpg');
+            background-size: cover; background-position: center;
+        }
+
+        .glass {
+            background: rgba(255, 255, 255, 0.04);
+            backdrop-filter: blur(25px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 20px; padding: 30px; width: 350px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.8);
+            text-align: center; border-top: 3px solid #00d4ff;
+        }
+
+        .logo-icon { font-size: 45px; color: #00d4ff; margin-bottom: 10px; }
+        h1 { font-family: 'Orbitron', sans-serif; font-size: 1rem; color: #fff; margin-bottom: 5px; text-transform: uppercase; }
+        
+        .bot-name {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 1.2rem;
+            color: #00d4ff;
+            text-shadow: 0 0 15px #00d4ff, 0 0 30px #0056b3;
+            margin-bottom: 5px;
+            letter-spacing: 1px;
+        }
+
+        .platform-tag {
+            font-family: 'Rajdhani', sans-serif;
+            font-size: 0.75rem;
+            color: #88f0ff;
+            text-shadow: 0 0 8px #00d4ff;
+            margin-bottom: 20px;
+            letter-spacing: 0.5px;
+            opacity: 0.9;
+            background: rgba(0, 212, 255, 0.1);
+            padding: 4px 12px;
+            border-radius: 20px;
+            display: inline-block;
+        }
+
+        .input-container {
+            position: relative;
+            margin: 8px 0;
+        }
+
+        input {
+            width: 100%; padding: 14px; margin: 0;
+            background: rgba(0,0,0,0.6); border: 1px solid #333;
+            border-radius: 10px; color: #fff; box-sizing: border-box; outline: none;
+            transition: 0.3s;
+            position: relative;
+            z-index: 2;
+        }
+        
+        input:focus { 
+            border-color: #00d4ff; 
+            background: rgba(0,0,0,0.8);
+        }
+
+        .input-glow {
+            position: absolute;
+            top: 0; left: 0; right: 0; bottom: 0;
+            background: rgba(0, 212, 255, 0.15);
+            border-radius: 10px;
+            filter: blur(12px);
+            opacity: 0;
+            transition: opacity 0.3s;
+            z-index: 1;
+        }
+
+        .input-container:focus-within .input-glow {
+            opacity: 1;
+        }
+
+        .checkbox-container {
+            display: flex; align-items: center; justify-content: flex-start;
+            margin: 15px 0; color: #ccc; font-size: 0.9rem;
+        }
+        .checkbox-container input {
+            width: auto; margin: 0 8px 0 0; accent-color: #00d4ff;
+        }
+
+        button {
+            width: 100%; padding: 15px; margin-top: 10px;
+            background: linear-gradient(45deg, #00d4ff, #0056b3);
+            border: none; border-radius: 10px; color: #fff;
+            font-weight: 700; cursor: pointer; transition: 0.3s;
+        }
+        button:hover { 
+            box-shadow: 0 0 20px rgba(0, 212, 255, 0.6); 
+            transform: scale(1.02); 
+        }
+
+        .flash-message {
+            background: rgba(239, 68, 68, 0.2);
+            border: 1px solid rgba(239, 68, 68, 0.3);
+            color: #fecaca;
+            padding: 10px;
+            border-radius: 10px;
+            margin-bottom: 15px;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+    <div id="intro"><div class="splash-text">panel host</div></div>
+
+    <div class="wrapper">
+        <div class="glass">
+            <div class="logo-icon"><i class="fas fa-microchip"></i></div>
+            <h1>المبرمج @RLH55</h1>
+            <div class="bot-name">𝗚𝗠𝗜𝟳𝗔 𝗦𝗧𝗢𝗥𝗘 </div>
+            <div class="platform-tag">منصة 𝗚𝗠𝗜𝟳𝗔 𝗦𝗧𝗢𝗥𝗘 و 𝐁𝐑𝐎 لأستضافة بوتات فري فاير</div>
+            {% with messages = get_flashed_messages() %}
+                {% if messages %}
+                    <div class="flash-message">
+                        {{ messages[0] }}
+                    </div>
+                {% endif %}
+            {% endwith %}
+            <form method="POST" action="{{ url_for('login') }}">
+                <div class="input-container">
+                    <input type="text" name="uid" placeholder="Username" required>
+                    <div class="input-glow"></div>
+                </div>
+                
+                <div class="input-container">
+                    <input type="password" name="password" placeholder="Password" required>
+                    <div class="input-glow"></div>
+                </div>
+                
+                <label class="checkbox-container">
+                    <input type="checkbox" name="remember"> ذكرني
+                </label>
+
+                <button type="submit">الدخول</button>
+            </form>
+
+            <div style="margin-top: 15px; font-size: 0.8rem; color: #666;">
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

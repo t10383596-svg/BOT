@@ -1,0 +1,40 @@
+{
+  "uid": "123",
+  "password_sha256": "a665a45920422f9d417e4867efdc4fb8a04a1f3fff1fa07e998e86f7f7a27ae3",
+  "source_dir": "instances/123",
+  "base_source_dir": "base_source",
+  "isolated": true,
+  "bot_name": "zenith",
+  "guest_uid": "4399455771",
+  "days": 1,
+  "expires_at": "2026-03-16 22:20:43",
+  "editable_replies": [
+    "help_welcome",
+    "help_menu_1",
+    "help_menu_2",
+    "help_menu_3",
+    "help_menu_4",
+    "help_menu_5",
+    "admin_reply",
+    "help_menu_6",
+    "help_menu_7",
+    "help_menu_8"
+  ],
+  "editable_commands": [
+    "help",
+    "admin",
+    "sp",
+    "status",
+    "inv",
+    "spam",
+    "info",
+    "check",
+    "lag",
+    "solo",
+    "rest",
+    "start",
+    "spm",
+    "send",
+    "room"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "uid": "4298468182",
+  "password_sha256": "9326e64706dca74cf0366f2ae12930cb70355fa447bab2b00ef8965d1d6d5ff6",
+  "source_dir": "instances/4298468182",
+  "base_source_dir": "base_source",
+  "isolated": true,
+  "bot_name": "hama",
+  "guest_uid": "",
+  "days": 30,
+  "expires_at": "2026-04-14 22:19:29",
+  "editable_replies": [
+    "help_welcome",
+    "help_menu_1",
+    "help_menu_2",
+    "help_menu_3",
+    "help_menu_4",
+    "help_menu_5",
+    "help_menu_6",
+    "help_menu_7",
+    "help_menu_8",
+    "admin_reply"
+  ],
+  "editable_commands": [
+    "help",
+    "admin",
+    "sp",
+    "status",
+    "inv",
+    "spam",
+    "info",
+    "check",
+    "lag",
+    "solo",
+    "rest",
+    "start",
+    "spm",
+    "send",
+    "room"
+  ]
+}
