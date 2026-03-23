@@ -1,7 +1,7 @@
 from flask import Flask, render_template, request, redirect, url_for, session, flash
 from pathlib import Path
 from datetime import datetime, timedelta
-import json, shutil, subprocess, sys, re, hashlib
+import json, shutil, subprocess, sys, re, hashlib, threading, time, requests
 import psutil
 
 BASE_DIR = Path(__file__).resolve().parent
@@ -10,6 +10,22 @@ INSTANCES_DIR = BASE_DIR / 'instances'
 BASE_SOURCE_DIR = BASE_DIR / 'base_source'
 app = Flask(__name__)
 app.secret_key = 'hama-panel-secret-key'
+
+def keep_alive():
+    """وظيفة لإرسال طلب لنفسه كل 10 دقائق لمنع Render من إيقاف البوت"""
+    time.sleep(30) # الانتظار قليلاً حتى يبدأ السيرفر بالعمل
+    while True:
+        try:
+            # سيتم محاولة الحصول على الرابط تلقائياً أو استخدام الرابط المحلي
+            # Render يغلق الخدمة إذا لم تستقبل طلبات HTTP
+            requests.get("http://127.0.0.1:5000/", timeout=10)
+            print("Self-ping sent successfully.")
+        except Exception as e:
+            print(f"Self-ping failed: {e}")
+        time.sleep(600) # 10 دقائق
+
+# تشغيل وظيفة التنبيه في خلفية التطبيق
+threading.Thread(target=keep_alive, daemon=True).start()
 ADMIN_USERNAME = 'd55_e'
 ADMIN_PASSWORD = 'd55_e'
 DATE_FMT = '%Y-%m-%d %H:%M:%S'
